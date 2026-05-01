@@ -1,0 +1,4 @@
+ticket,category,action,response
+I want a refund,billing,AUTO_REPLY,Check billing section.
+My account is hacked,account,ESCALATE,Issue escalated to human support.
+App crashes,technical,AUTO_REPLY,Restart the app.

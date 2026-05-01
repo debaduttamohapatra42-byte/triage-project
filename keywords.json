@@ -1,0 +1,6 @@
+{
+  "billing": ["refund", "payment", "charge"],
+  "account": ["login", "password", "account"],
+  "technical": ["error", "bug", "crash"],
+  "security": ["hack", "breach"]
+}
